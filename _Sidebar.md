@@ -9,3 +9,4 @@
 ***
 # Navigation
 [Home](https://github.com/mksipe/System-Services/wiki)
+[Troubleshooting](https://github.com/mksipe/System-Services/wiki/Troubleshooting)
