@@ -12,7 +12,7 @@ When you start the installation of the lib, all of the files are relocated to th
 
 > ## Additional Information
 
-Testing OS: Kali
+Testing OS: Kali-rolling
 
 
 
