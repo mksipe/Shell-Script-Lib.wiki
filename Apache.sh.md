@@ -58,3 +58,7 @@ S: Enables header modules
 T: Adds final security configurations to the configuration file
 
 U: Restarts the apache process
+
+## Additional Info
+
+The Apache2-2.sh and Apache2.sh scripts are not required to run. This can be deleted. It is a less complex version of this script. 
