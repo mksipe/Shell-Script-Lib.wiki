@@ -1,6 +1,6 @@
-
 > # Welcome to the MK3S Shell Script Library.
 ***
+![](https://github.com/mksipe/Shell-Script-Lib/blob/master/.github/logo.jpeg)
 
 > ## What is this?
 
