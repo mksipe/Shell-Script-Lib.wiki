@@ -1,6 +1,6 @@
 > # Welcome to the MK3S Shell Script Library.
 ***
-![](https://github.com/mksipe/Shell-Script-Lib/blob/master/.github/logo.jpeg)
+<img align="left" width="300" height="300" src="https://github.com/mksipe/Shell-Script-Lib/blob/master/.github/logo.jpeg">
 
 > ## What is this?
 
@@ -12,7 +12,8 @@ When you start the installation of the lib, all of the files are relocated to th
 
 > ## Additional Information
 
-Testing OS: Kali-rolling
+* Testing OS: Kali-rolling
 
+* Commits are strongly requested through pull requests.
 
 
