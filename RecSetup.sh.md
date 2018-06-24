@@ -17,4 +17,8 @@ B: Runs premade scripts.
 
 C: Cleans system of unneeded packages.
 
-D: Attempts to install a python GUI.
+D: Sets user privilege on the directory.
+
+E: Attempts to install GUI packages and scripts.
+
+F: Starts a service that continuously reenables recommended services and programs. (UFW, Iptables, Apache, Etc.)
