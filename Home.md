@@ -1,4 +1,4 @@
-> # Welcome to the MK3S Shell Script Library.
+> # Welcome to the Mksipe Shell Script Library.
 ***
 <img align="left" width="300" height="300" src="https://github.com/mksipe/Shell-Script-Lib/blob/master/.github/logo.jpeg">
 
