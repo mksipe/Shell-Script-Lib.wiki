@@ -16,15 +16,23 @@ B: Creates a new configuration file. (/etc/vsftpd-anon.conf)
 
 C: Writes into the new conf file.
 {
+
 listen=YES
+
 local_enable=NO
+
 anonymous_enable=YES
+
 anon_root=/home/anon_user
+
 anon_max_rate=2048000
+
 listen_adress= $(hostname -I)
+
 listen_port=21
+
 }
 
-D: Adds config file to vsftpd
+D: Adds the config file to vsftpd
 
 E: Starts VSFTPD
