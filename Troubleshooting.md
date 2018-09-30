@@ -10,3 +10,7 @@ There is an issue that is known for ssh to not allow connections on port 22 or 6
 2. `service ssh restart`
 
 3. `ufw enable`
+
+## RecSetup
+
+Issues where you update your system then upgrade and suddenly your system will not allow any rules because you need to reboot. If this happens to stop the script immediately. Reboot your system with the `reboot` command and run the script again. It should work faster since it has fewer processes to run. This should cause the errors of the ufw and iptables to be fixed and should allow the other apt processes to work. The SSH error is adjecent to this error.
