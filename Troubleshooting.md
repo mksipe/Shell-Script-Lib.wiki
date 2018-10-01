@@ -13,6 +13,9 @@ There is an issue that is known for ssh to not allow connections on port 22 or 6
 
 3. `ufw enable`
 
+### SSH is on and accepting connections on 22 or 62111 but netstat shows that there are no ports listening on either. 
+
+This issue is caused by a UFW being disabled or not allowing connections because rules have not been set. To fix this problem you need to enable ufw (`ufw enable`).
 ***
 
 ## RecSetup
