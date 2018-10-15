@@ -2,7 +2,7 @@
 ***
 ## Basic Info
 
-Purpose: Creates a snonymous vsftpd configuration profile.
+Purpose: Creates an anonymous vsftpd configuration profile.
 
 Runtime: On Demand
 
