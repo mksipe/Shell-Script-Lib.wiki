@@ -24,7 +24,8 @@ After this has initialized the directory contining the scripts are in `/bin/lib/
 
 If you already have it installed and you want to update it, In the Shell-Script-Lib Directory use:
 
-5. `git pull`
+5. `cd /bin/lib/sh/MK3S/maintain/`
+6. `git pull`
 
 > ## Additional Information
 
